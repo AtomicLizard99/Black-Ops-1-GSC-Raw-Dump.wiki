@@ -285,3 +285,5 @@ elevator thread rise();
 elevator notify( "rise" );
 elevator waittill( "rise done" );
 This rise() thread waits until something notifies the elevator it was attached to, causing it to wake up and start executing. Once it has completed moving the elevator, it sends a notify back through the elevator that it is done. The thread begins with an endOn("death") statement, which will cause the thread to cease if the elevator is ever destroyed.
+
+[From the treyarch wiki.](http://web.archive.org/web/20110821043246/http://wiki.treyarch.com/wiki/Main_Page)
