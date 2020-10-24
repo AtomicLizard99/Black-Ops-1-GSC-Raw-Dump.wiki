@@ -17,4 +17,4 @@ The second is the level module, which may be made up of one or more files prefix
 
 Notice the second line. The first token, "level", declares the thing which will be acted upon, the second, "thread", declares that a new thread is desired (threads will be discussed in more detail later on), and the third token acts as input, telling the script the name of the function to be used as the basis of the new thread. This third token is in fact made up of two pieces separated by the pair of colons. The first, "maps\amb_pkg_test_amb", tells which file to look in relative to the raw directory, and the second, "main()", identifies the name of the function to be found within that file. If we wished to reference a function in the same file, we would not need the pathing declaration, or the double colons.
 
-[From the treyarch wiki.](`http://web.archive.org/web/20110821043246/http://wiki.treyarch.com/wiki/Main_Page`)
+[From the Treyarch wiki.](http://web.archive.org/web/20110821043246/http://wiki.treyarch.com/wiki/Main_Page)
