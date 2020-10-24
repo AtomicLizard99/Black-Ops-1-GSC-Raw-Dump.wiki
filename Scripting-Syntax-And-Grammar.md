@@ -34,20 +34,21 @@ The "//" declares that script should ignore any text (including it) on the remai
 ### **Variables, Arrays and Structs**
 Variables are not formally declared, instead, you simply name a new variable and assign a value to it:
 
-var_int = 7; // declare an integer variable
-var_float = 4.2; // declare a float variable
-var_string = "test_string"; // declare a string variable
+    var_int = 7; // declare an integer variable
+    var_float = 4.2; // declare a float variable
+    var_string = "test_string"; // declare a string variable
+
 GSC is loosely typed, i.e. a variable receives a type (int, float, bool, string, etc.) when it is created based on the value or variable assigned to it. Functions, particularly builtin functions (functions defined in code instead of other script files), will sometimes perform validation on input parameters to ensure that the expected data type is being passed in.
 
 There are some types which can be silently interchanged, for example:
 
-// set the variable to var_int concatenated as a string onto the end of var_string
-    var_compound_string = var_string + var_int;
+    // set the variable to var_int concatenated as a string onto the end of var_string
+        var_compound_string = var_string + var_int;
 
-// the == operator signifies the value of var_compound_string must be the same as "test_string7"
-    if ( var_compound_string == "test_string7" )
-        return true;
-    In the above example var_int is automatically treated as a string for the scope of the expression, simplifying the creation of compound strings.
+    // the == operator signifies the value of var_compound_string must be the same as "test_string7"
+        if ( var_compound_string == "test_string7" )
+            return true;
+In the above example var_int is automatically treated as a string for the scope of the expression, simplifying the creation of compound strings.
 
 Finally, there is a special "undefined" data type, which is returned by variables that do not yet exist or haven't been initialized. This case can be tested for through the "isDefined" function:
 
